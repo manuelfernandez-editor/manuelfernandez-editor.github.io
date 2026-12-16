@@ -33,7 +33,7 @@ html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px)
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--accent);margin:0;line-height:.95;letter-spacing:-.02em}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 28px}
 
 /* header */
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
@@ -188,17 +188,18 @@ h2{font-size:clamp(46px,8vw,104px);margin-bottom:34px}
 .band h2{color:var(--on-band);margin:0 0 12px;font-size:clamp(56px,11vw,150px)}
 .band p{margin:0;font-style:italic;font-size:clamp(20px,2.4vw,28px)}
 
-.work{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:56px;align-items:center;padding:72px 0;border-bottom:1px solid var(--line)}
+.work{display:grid;grid-template-columns:minmax(260px,430px) 1fr;gap:72px;align-items:center;padding:72px 0;border-bottom:1px solid var(--line)}
 .work:last-of-type{border-bottom:0}
-.work.flip{grid-template-columns:1fr minmax(260px,360px)}
+.work.flip{grid-template-columns:1fr minmax(260px,430px)}
 .work.flip .media{order:2}
-.work.social{grid-template-columns:minmax(300px,1.1fr) 1fr}
+.work.social{grid-template-columns:minmax(300px,1.2fr) 1fr}
 .work h3{font-size:clamp(40px,6vw,76px);margin-bottom:18px}
 .work p{margin:0 0 18px;max-width:520px;font-size:19px}
 .phone{background:#0b0b0e;border-radius:38px;padding:11px;box-shadow:0 18px 50px rgba(49,24,255,.22);width:100%}
 .phone video{display:block;width:100%;border-radius:28px;background:#000}
 .phone.r34 video{aspect-ratio:3/4}
 .phone.r916 video{aspect-ratio:9/16}
+.phone.r916{max-width:340px;margin-left:auto;margin-right:auto}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .cap{font-size:14px;color:var(--muted);text-align:center;margin:10px 0 0}
 .links{display:flex;flex-direction:column;gap:10px;margin-top:6px}
