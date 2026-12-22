@@ -203,6 +203,16 @@ h2{font-size:clamp(46px,8vw,104px);margin-bottom:34px}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .cap{font-size:14px;color:var(--muted);text-align:center;margin:10px 0 0}
 .links{display:flex;flex-direction:column;gap:10px;margin-top:6px}
+.tk-list{margin-top:10px;border-top:1px solid var(--line)}
+.tk-row{display:grid;grid-template-columns:1fr auto;grid-template-areas:"l g" "n g";gap:6px 24px;align-items:center;padding:20px 2px;border-bottom:1px solid var(--line);text-decoration:none;color:inherit;transition:padding .2s}
+.tk-row.solo{grid-template-areas:"l g";padding:16px 2px}
+.s-l{grid-area:l;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.s-n{grid-area:n;display:flex;flex-wrap:wrap;gap:6px 32px}
+.s-n span{display:flex;align-items:baseline;gap:9px;font-size:14px;color:var(--muted)}
+.s-n b{font:400 38px/1 var(--serif);color:var(--fg);letter-spacing:-.01em}
+.s-g{grid-area:g;font-size:14px;color:var(--accent);white-space:nowrap;transition:transform .2s}
+.tk-row:hover .s-g{transform:translateX(4px)}
+.tk-row:hover .s-l{color:var(--accent)}
 .lnk{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:14px 18px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:var(--surface);font-size:16px}
 .lnk:hover{border-color:var(--accent)}
 .lnk em{font-style:normal;color:var(--muted);font-size:14px}
@@ -420,9 +430,9 @@ footer{padding:28px 0 36px;font-size:14px;color:var(--muted);text-align:center}
         <h3>sports edits</h3>
         <p>El fútbol se mira en segundos, así que cada corte tiene que pegar. Armo jugadas con ritmo, zooms, textos que siguen la acción y sonido que empuja, para que nadie haga scroll antes del final.</p>
         <div class="pieces" role="tablist"><button type="button" class="piece on" data-i="0" role="tab" aria-label="ver video 1"><span class="play"></span><span class="dur">0:45</span></button><button type="button" class="piece" data-i="1" role="tab" aria-label="ver video 2"><span class="play"></span><span class="dur">1:51</span></button></div>
-        <div class="links">
-          <a class="lnk" href="https://www.tiktok.com/@pichistaa/video/7709300260132244744" target="_blank" rel="noopener"><span>Mi edit favorito<br><em>7 mil visualizaciones · 1.400 likes</em></span><i>ver en TikTok →</i></a>
-          <a class="lnk" href="https://www.tiktok.com/@pichistaa/video/7668777425517448469" target="_blank" rel="noopener"><span>El que más pegó<br><em>~80 mil visualizaciones · 10 mil likes</em></span><i>ver en TikTok →</i></a>
+        <div class="tk-list">
+          <a class="tk-row" href="https://www.tiktok.com/@pichistaa/video/7709300260132244744" target="_blank" rel="noopener"><span class="s-l">Mi edit favorito</span><span class="s-n"><span><b>7 mil</b>visualizaciones</span><span><b>1.400</b>likes</span></span><span class="s-g">Ver en TikTok ↗</span></a>
+          <a class="tk-row" href="https://www.tiktok.com/@pichistaa/video/7668777425517448469" target="_blank" rel="noopener"><span class="s-l">El que más pegó</span><span class="s-n"><span><b>~80 mil</b>visualizaciones</span><span><b>10 mil</b>likes</span></span><span class="s-g">Ver en TikTok ↗</span></a>
         </div>
       </div>
     </article>
@@ -433,8 +443,8 @@ footer{padding:28px 0 36px;font-size:14px;color:var(--muted);text-align:center}
         <h3>music edits</h3>
         <p>La canción manda y el edit tiene que sentirlo. Sincronizo cortes, transiciones y texto con el pulso del tema, y sumo la letra en pantalla cuando aporta, para que imagen y música se sientan una sola cosa.</p>
         <div class="pieces" role="tablist"><button type="button" class="piece on" data-i="0" role="tab" aria-label="ver video 1"><span class="play"></span><span class="dur">1:37</span></button><button type="button" class="piece" data-i="1" role="tab" aria-label="ver video 2"><span class="play"></span><span class="dur">1:25</span></button></div>
-        <div class="links">
-          <a class="lnk" href="https://www.tiktok.com/@pichistaa/video/7538235390445014278" target="_blank" rel="noopener"><span>Más music edits</span><i>ver en TikTok →</i></a>
+        <div class="tk-list">
+          <a class="tk-row solo" href="https://www.tiktok.com/@pichistaa/video/7538235390445014278" target="_blank" rel="noopener"><span class="s-l">Más music edits</span><span class="s-g">Ver en TikTok ↗</span></a>
         </div>
       </div>
       <div class="media"><div class="pstage">
